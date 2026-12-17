@@ -1,0 +1,32 @@
+{
+  "train_pool": {
+    "raw_rows": 1121976,
+    "conflicting_urls_removed": 143,
+    "final_rows": 1017407,
+    "malicious": 329309,
+    "safe": 688098
+  },
+  "ext_hannousse": {
+    "raw_rows": 11430,
+    "conflicting_urls_removed": 0,
+    "final_rows": 11072,
+    "malicious": 5358,
+    "safe": 5714,
+    "overlap_with_training_removed": 2699
+  },
+  "ext_fresh": {
+    "raw_rows": 10120,
+    "conflicting_urls_removed": 0,
+    "final_rows": 10116,
+    "malicious": 5116,
+    "safe": 5000,
+    "overlap_with_training_removed": 1602
+  },
+  "ext_rwanda": {
+    "raw_rows": 70,
+    "conflicting_urls_removed": 0,
+    "final_rows": 70,
+    "malicious": 30,
+    "safe": 40
+  }
+}

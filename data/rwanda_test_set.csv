@@ -1,0 +1,71 @@
+url,label,note
+https://irembo.gov.rw/home/citizen/all_services,0,official
+https://irembo.gov.rw/rolportal/web/rol/application-form,0,official
+https://www.bk.rw/personal/accounts,0,official
+https://www.bk.rw/business/loans,0,official
+https://www.mtn.co.rw/momo/,0,official
+https://www.mtn.co.rw/bundles/internet-bundles,0,official
+https://www.airtel.co.rw/airtel-money,0,official
+https://www.rra.gov.rw/en/domestic-tax-services,0,official
+https://www.rssb.rw/index.php/pension,0,official
+https://www.bnr.rw/financial-stability/,0,official
+https://www.bpr.rw/personal-banking,0,official
+https://equitybank.co.rw/personal/accounts,0,official
+https://www.ur.ac.rw/?page_id=1234,0,official
+https://cst.ur.ac.rw/,0,official
+https://www.risa.gov.rw/digital-ambassadors-programme,0,official
+https://www.gov.rw/government/,0,official
+https://www.minict.gov.rw/news,0,official
+https://www.moh.gov.rw/news-detail/stunting,0,official
+https://rbc.gov.rw/index.php?id=707,0,official
+https://www.rdb.rw/investment-opportunities/,0,official
+https://www.rib.gov.rw/updates/news/news-detail/public-notice-3,0,official
+https://www.police.gov.rw/media/news-detail/news/road-safety,0,official
+https://nisr.gov.rw/publication/2150,0,official
+https://www.newtimes.co.rw/article/34584/news/finance/banks-raise-alarm-over-surge-in-phishing-attempts,0,media
+https://igihe.com/amakuru/u-rwanda/article/abanyeshuri,0,media
+https://www.ktpress.rw/2019/06/fraudsters-hiding-behind-irembo-code/,0,media
+https://www.visitrwanda.com/destinations/volcanoes-national-park/,0,tourism
+https://www.rwandair.com/book-a-flight,0,airline
+https://www.kigaliconventioncentre.com/events,0,venue
+https://www.ecobank.com/rw/personal-banking,0,bank
+https://www.imbank.com/rwanda/,0,bank
+https://www.cogebanque.co.rw/personal/,0,bank
+https://www.ines.ac.rw/admissions,0,university
+https://www.alueducation.com/apply/,0,university
+https://www.cmu.edu/africa/,0,university
+https://docs.google.com/forms/d/e/1FAIpQLSf/viewform,0,service
+https://chat.whatsapp.com/Kq3xYzAbCdEfGhIjKl,0,service
+https://www.youtube.com/watch?v=dQw4w9WgXcQ,0,service
+https://www.facebook.com/IremboRwanda/,0,service
+https://x.com/RwandaPolice/status/1800000000000000000,0,service
+https://bk-rwanda-verify.com/login,1,synthetic: fake BK account suspension
+https://bk.rw-secure-update.xyz/customer/verify,1,synthetic: BK subdomain trick
+https://bankofkigali-online.site/ebanking/signin,1,synthetic: fake BK e-banking
+http://bankofklgali.com/account/update,1,synthetic: BK typosquat
+https://irembo-gov-rw.online/citizen/update-details,1,synthetic: fake Irembo
+https://irembo.verification-portal.top/nida/confirm,1,synthetic: Irembo subdomain trick
+http://irernbo.com/login,1,synthetic: Irembo typosquat rn->m
+https://mtn-momo-bonus.xyz/claim?amount=500000,1,synthetic: fake MoMo prize
+https://momo-rwanda-reward.icu/winner/claim.php,1,synthetic: fake MoMo prize
+https://mtnrwanda-promo.click/free-data,1,synthetic: fake MTN data
+http://41.186.22.14/momo/pin/verify.php,1,synthetic: raw IP MoMo PIN
+https://airtel-money-rw.live/account/unlock,1,synthetic: fake Airtel Money
+https://equitybank-rw-secure.com/online/login,1,synthetic: fake Equity
+https://bpr-rwanda.support/ebank/kyc-update,1,synthetic: fake BPR KYC
+https://rra-gov-rw.info/refund/claim,1,synthetic: fake RRA refund
+https://rssb-pension-check.online/verify-id,1,synthetic: fake RSSB
+https://rdb-jobs.site/internship/apply-fee,1,synthetic: fake job fee
+https://ur-ac-rw-bursary.top/student/login,1,synthetic: fake UR bursary
+https://whatsapp-verify-code.cyou/rw/otp,1,synthetic: WhatsApp OTP theft
+https://bk-rw.firebaseapp.com/secure/login,1,synthetic: BK on free hosting
+https://irembo-services.vercel.app/payment,1,synthetic: Irembo on free hosting
+https://momo-refund.000webhostapp.com/index.php,1,synthetic: MoMo on free hosting
+https://unicef-rwanda-grant.weebly.com/apply,1,synthetic: fake UNICEF grant
+https://login-bankofkigali.com.account-verify.ml/,1,synthetic: nested fake domain
+http://xn--irmbo-fsa.com/login,1,synthetic: punycode lookalike
+https://secure-bk-rw.com/verify/otp?session=8f3a9c2e1b,1,synthetic: OTP theft
+https://mtn-rw-giveaway.shop/spin-and-win,1,synthetic: fake giveaway
+https://rwanda-covid-fund.claims-portal.xyz/register,1,synthetic: fake fund
+https://nida-rwanda-id-update.com/id/confirm,1,synthetic: fake NIDA
+https://kcb-rw-alert.info/account-suspended,1,synthetic: fake KCB
