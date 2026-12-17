@@ -1,0 +1,12 @@
+model,features,train_s,validation_f1,hannousse_f1,fresh_dec2026_f1,rwanda_f1,val_recall,val_fpr,val_roc_auc
+Rules only (no ML),A: 34 hand-made features,0.0,0.4203,0.485,0.662,0.9508,0.2755,0.018,
+Logistic Regression,A: 34 hand-made features,0.7,0.7106,0.7091,0.8302,0.9524,0.5868,0.0327,0.8714
+Naive Bayes (Gaussian),A: 34 hand-made features,0.0,0.6233,0.6656,0.8063,0.9375,0.4934,0.0453,0.8306
+Decision Tree,A: 34 hand-made features,1.7,0.7285,0.7561,0.8506,0.7941,0.7326,0.1406,0.7909
+Random Forest,A: 34 hand-made features,25.7,0.8115,0.822,0.8894,0.8696,0.7819,0.0732,0.9159
+LightGBM,A: 34 hand-made features,4.8,0.8253,0.8305,0.8946,0.9375,0.7799,0.0555,0.9348
+Neural Network (MLP),A: 34 hand-made features,14.7,0.8173,0.8209,0.8764,0.8451,0.7686,0.0566,0.9268
+Naive Bayes (Multinomial),B: character n-grams,0.3,0.852,0.8515,0.7959,0.8197,0.8269,0.0577,0.9574
+Logistic Regression,B: character n-grams,19.9,0.8754,0.8785,0.8383,0.8657,0.8203,0.0272,0.9651
+Linear SVM,B: character n-grams,4.0,0.8815,0.8813,0.8494,0.8657,0.8264,0.0245,0.9647
+LightGBM + n-gram score,C: both combined,4.7,0.9042,0.8955,0.9031,0.8824,0.8745,0.0302,0.9767

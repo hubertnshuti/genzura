@@ -1,0 +1,71 @@
+url,true_label,note,model_score,model_verdict,with_allowlist,reasons
+https://irembo.gov.rw/home/citizen/all_services,safe,official,15,SUSPICIOUS,SAFE,official / verified website
+https://irembo.gov.rw/rolportal/web/rol/application-form,safe,official,29,SUSPICIOUS,SAFE,official / verified website
+https://www.bk.rw/personal/accounts,safe,official,96,DANGEROUS,SAFE,official / verified website
+https://www.bk.rw/business/loans,safe,official,39,SUSPICIOUS,SAFE,official / verified website
+https://www.mtn.co.rw/momo/,safe,official,24,SUSPICIOUS,SAFE,official / verified website
+https://www.mtn.co.rw/bundles/internet-bundles,safe,official,3,SAFE,SAFE,official / verified website
+https://www.airtel.co.rw/airtel-money,safe,official,4,SAFE,SAFE,official / verified website
+https://www.rra.gov.rw/en/domestic-tax-services,safe,official,1,SAFE,SAFE,official / verified website
+https://www.rssb.rw/index.php/pension,safe,official,8,SAFE,SAFE,official / verified website
+https://www.bnr.rw/financial-stability/,safe,official,3,SAFE,SAFE,official / verified website
+https://www.bpr.rw/personal-banking,safe,official,5,SAFE,SAFE,official / verified website
+https://equitybank.co.rw/personal/accounts,safe,official,97,DANGEROUS,SAFE,official / verified website
+https://www.ur.ac.rw/?page_id=1234,safe,official,0,SAFE,SAFE,official / verified website
+https://cst.ur.ac.rw/,safe,official,0,SAFE,SAFE,official / verified website
+https://www.risa.gov.rw/digital-ambassadors-programme,safe,official,1,SAFE,SAFE,official / verified website
+https://www.gov.rw/government/,safe,official,2,SAFE,SAFE,
+https://www.minict.gov.rw/news,safe,official,1,SAFE,SAFE,official / verified website
+https://www.moh.gov.rw/news-detail/stunting,safe,official,2,SAFE,SAFE,official / verified website
+https://rbc.gov.rw/index.php?id=707,safe,official,5,SAFE,SAFE,official / verified website
+https://www.rdb.rw/investment-opportunities/,safe,official,42,SUSPICIOUS,SAFE,official / verified website
+https://www.rib.gov.rw/updates/news/news-detail/public-notice-3,safe,official,2,SAFE,SAFE,official / verified website
+https://www.police.gov.rw/media/news-detail/news/road-safety,safe,official,3,SAFE,SAFE,official / verified website
+https://nisr.gov.rw/publication/2150,safe,official,2,SAFE,SAFE,official / verified website
+https://www.newtimes.co.rw/article/34584/news/finance/banks-raise-alarm-over-surge-in-phishing-attempts,safe,media,0,SAFE,SAFE,
+https://igihe.com/amakuru/u-rwanda/article/abanyeshuri,safe,media,1,SAFE,SAFE,
+https://www.ktpress.rw/2019/06/fraudsters-hiding-behind-irembo-code/,safe,media,1,SAFE,SAFE,"uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://www.visitrwanda.com/destinations/volcanoes-national-park/,safe,tourism,0,SAFE,SAFE,
+https://www.rwandair.com/book-a-flight,safe,airline,1,SAFE,SAFE,
+https://www.kigaliconventioncentre.com/events,safe,venue,17,SUSPICIOUS,SUSPICIOUS,unusually long link
+https://www.ecobank.com/rw/personal-banking,safe,bank,6,SAFE,SAFE,official / verified website
+https://www.imbank.com/rwanda/,safe,bank,14,SUSPICIOUS,SUSPICIOUS,letter patterns in the link resemble known scam links
+https://www.cogebanque.co.rw/personal/,safe,bank,74,SUSPICIOUS,SUSPICIOUS,letter patterns in the link resemble known scam links
+https://www.ines.ac.rw/admissions,safe,university,3,SAFE,SAFE,official / verified website
+https://www.alueducation.com/apply/,safe,university,89,DANGEROUS,DANGEROUS,letter patterns in the link resemble known scam links
+https://www.cmu.edu/africa/,safe,university,0,SAFE,SAFE,
+https://docs.google.com/forms/d/e/1FAIpQLSf/viewform,safe,service,100,DANGEROUS,SAFE,official / verified website
+https://chat.whatsapp.com/Kq3xYzAbCdEfGhIjKl,safe,service,100,DANGEROUS,SAFE,official / verified website
+https://www.youtube.com/watch?v=dQw4w9WgXcQ,safe,service,0,SAFE,SAFE,official / verified website
+https://www.facebook.com/IremboRwanda/,safe,service,2,SAFE,SAFE,official / verified website
+https://x.com/RwandaPolice/status/1800000000000000000,safe,service,1,SAFE,SAFE,official / verified website
+https://bk-rwanda-verify.com/login,scam,synthetic: fake BK account suspension,100,DANGEROUS,DANGEROUS,letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); website name looks random or machine-generated
+https://bk.rw-secure-update.xyz/customer/verify,scam,synthetic: BK subdomain trick,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; uses a domain ending often abused by scammers (.xyz, .top, .online...); website name has many dashes (e.g. bk-rwanda-verify)"
+https://bankofkigali-online.site/ebanking/signin,scam,synthetic: fake BK e-banking,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; uses a domain ending often abused by scammers (.xyz, .top, .online...); uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+http://bankofklgali.com/account/update,scam,synthetic: BK typosquat,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; contains bait words like 'login', 'verify', 'claim', 'bonus'"
+https://irembo-gov-rw.online/citizen/update-details,scam,synthetic: fake Irembo,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+https://irembo.verification-portal.top/nida/confirm,scam,synthetic: Irembo subdomain trick,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; uses a domain ending often abused by scammers (.xyz, .top, .online...); uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+http://irernbo.com/login,scam,synthetic: Irembo typosquat rn->m,100,DANGEROUS,DANGEROUS,letter patterns in the link resemble known scam links
+https://mtn-momo-bonus.xyz/claim?amount=500000,scam,synthetic: fake MoMo prize,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+https://momo-rwanda-reward.icu/winner/claim.php,scam,synthetic: fake MoMo prize,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+https://mtnrwanda-promo.click/free-data,scam,synthetic: fake MTN data,94,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+http://41.186.22.14/momo/pin/verify.php,scam,synthetic: raw IP MoMo PIN,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name contains many numbers; uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://airtel-money-rw.live/account/unlock,scam,synthetic: fake Airtel Money,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+https://equitybank-rw-secure.com/online/login,scam,synthetic: fake Equity,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://bpr-rwanda.support/ebank/kyc-update,scam,synthetic: fake BPR KYC,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; uses a domain ending often abused by scammers (.xyz, .top, .online...); uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://rra-gov-rw.info/refund/claim,scam,synthetic: fake RRA refund,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+https://rssb-pension-check.online/verify-id,scam,synthetic: fake RSSB,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+https://rdb-jobs.site/internship/apply-fee,scam,synthetic: fake job fee,70,SUSPICIOUS,SUSPICIOUS,"letter patterns in the link resemble known scam links; uses a brand name (bank, MTN, Irembo...) but is not that brand's real website; website name has many dashes (e.g. bk-rwanda-verify)"
+https://ur-ac-rw-bursary.top/student/login,scam,synthetic: fake UR bursary,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+https://whatsapp-verify-code.cyou/rw/otp,scam,synthetic: WhatsApp OTP theft,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+https://bk-rw.firebaseapp.com/secure/login,scam,synthetic: BK on free hosting,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; hosted on a free website builder often abused for scams; uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://irembo-services.vercel.app/payment,scam,synthetic: Irembo on free hosting,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; hosted on a free website builder often abused for scams; uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://momo-refund.000webhostapp.com/index.php,scam,synthetic: MoMo on free hosting,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; hosted on a free website builder often abused for scams; uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://unicef-rwanda-grant.weebly.com/apply,scam,synthetic: fake UNICEF grant,99,DANGEROUS,DANGEROUS,hosted on a free website builder often abused for scams; website name has many dashes (e.g. bk-rwanda-verify); website name looks random or machine-generated
+https://login-bankofkigali.com.account-verify.ml/,scam,synthetic: nested fake domain,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; uses a domain ending often abused by scammers (.xyz, .top, .online...); website name has many dashes (e.g. bk-rwanda-verify)"
+http://xn--irmbo-fsa.com/login,scam,synthetic: punycode lookalike,100,DANGEROUS,DANGEROUS,letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify)
+https://secure-bk-rw.com/verify/otp?session=8f3a9c2e1b,scam,synthetic: OTP theft,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://mtn-rw-giveaway.shop/spin-and-win,scam,synthetic: fake giveaway,96,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://rwanda-covid-fund.claims-portal.xyz/register,scam,synthetic: fake fund,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
+https://nida-rwanda-id-update.com/id/confirm,scam,synthetic: fake NIDA,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a brand name (bank, MTN, Irembo...) but is not that brand's real website"
+https://kcb-rw-alert.info/account-suspended,scam,synthetic: fake KCB,100,DANGEROUS,DANGEROUS,"letter patterns in the link resemble known scam links; website name has many dashes (e.g. bk-rwanda-verify); uses a domain ending often abused by scammers (.xyz, .top, .online...)"
